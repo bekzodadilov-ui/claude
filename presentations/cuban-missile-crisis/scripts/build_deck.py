@@ -267,10 +267,8 @@ def polaroid(slide, cx, cy, pw, ph, rot, key, caption, clip=True, pending=""):
 
 
 def notes(slide, s):
-    n = len(s.split())
-    if not 80 <= n <= 120:
-        WARN.append(f"notes length {n} words")
-    slide.notes_slide.notes_text_frame.text = s
+    """Speaker notes are intentionally not written into the deck (user asked for slides only)."""
+    return None
 
 
 # ---------------------------------------------------------------- deck

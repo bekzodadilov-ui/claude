@@ -2,7 +2,7 @@
 
 Research-proposal pitch (8 slides, 16:9, ~5 min) for Miraziz Mirzafarov, Webster University Tashkent.
 
-- Deck: `Cuban_Missile_Crisis_Research_Proposal.pptx` (speaker notes on every slide)
+- Deck: `Cuban_Missile_Crisis_Research_Proposal.pptx` (slides only, no speaker notes)
 - Previews: `previews/slide-1.png` … `slide-8.png` (rendered with free look-alike fonts: Arvo for Rockwell, Gelasio for Georgia)
 - Rebuild: `python3 scripts/make_assets.py assets && scripts/render.sh`
 - Add archival photos: put `jfk`, `khrushchev`, `u2`, `excomm` (.jpg/.png) in a folder, run

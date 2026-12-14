@@ -124,7 +124,7 @@ s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: M, y: 5.25, w: 6.9, h: 1.45, rect
   fill: { color: MOSS, transparency: 25 }, line: { color: GOLD, width: 0.75, transparency: 50 } });
 T(s, [
   { text: "Team", options: { bold: true, color: GOLD, fontSize: 14, breakLine: true } },
-  { text: "Bekzodjon Kirgizbayev (Team Leader) · Yasminabonu Muxamedova · Miraziz Mirzafarov · Samira Karimova · Diyora Yunusova",
+  { text: ["Bekzodjon Kirgizbayev (Team Leader)", "Samira Karimova", "Yasminabonu Muxamedova", "Diyora Yunusova", "Miraziz Mirzafarov"].map((t) => t.replace(/ /g, "\u00A0")).join(" · "),
     options: { fontSize: 14, color: OFF } },
 ], { x: M + 0.3, y: 5.38, w: 6.35, h: 1.2, paraSpaceAfter: 4 });
 
@@ -134,11 +134,11 @@ s.addImage({ path: path.join(IMG, "s02_team.jpg"), x: 0, y: 0, w: W, h: 3.6, alt
 title(s, "Our Team");
 T(s, "Five students, five parts of the project — presented in this order.", { x: M, y: 1.3, w: 8, h: 0.45, fontSize: 17, italic: true, color: OFF });
 const team = [
-  ["Bekzodjon", "Kirgizbayev", "Team leader", "Slides 1–2, 19–20"],
-  ["Samira", "Karimova", "Problem research & sources", "Slides 3–6"],
-  ["Yasminabonu", "Muxamedova", "Prepared and ran the challenge", "Slides 7–10"],
-  ["Diyora", "Yunusova", "Check-in records & results", "Slides 11–14"],
-  ["Miraziz", "Mirzafarov", "Problem analysis, Plastic Free July comparison, stakeholders", "Slides 15–18"],
+  ["Bekzodjon", "Kirgizbayev", "Team leader", "Slides 1–3"],
+  ["Samira", "Karimova", "Problem research & sources", "Slides 4–7"],
+  ["Yasminabonu", "Muxamedova", "Prepared and ran the challenge", "Slides 8–11"],
+  ["Diyora", "Yunusova", "Check-in records & results", "Slides 12–16"],
+  ["Miraziz", "Mirzafarov", "Problem analysis, Plastic Free July comparison, stakeholders", "Slides 17–21"],
 ];
 {
   const gap = 0.25, cw = (CW - 4 * gap) / 5, y = 3.35, h = 3.25;
@@ -155,8 +155,37 @@ const team = [
 }
 footer(s, "Bekzodjon Kirgizbayev");
 
+// 3 — What we will cover (Bekzodjon)
+s = newSlide("Content");
+s.addImage({ path: path.join(IMG, "s03_contents.jpg"), x: W - 4.6, y: 0, w: 4.6, h: H, altText: "Photo: a mountain of plastic rubbish" });
+title(s, "What We Will Cover");
+{
+  const parts = [
+    ["The Problem", "Plastic waste, Uzbekistan, why students", "Samira", "Karimova"],
+    ["The Challenge", "The idea, launch day, running it on Telegram", "Yasminabonu", "Muxamedova"],
+    ["Results", "Check-ins, plastic avoided, budget, goals", "Diyora", "Yunusova"],
+    ["Analysis & Lessons", "Stakeholders, Plastic Free July, lessons learned", "Miraziz", "Mirzafarov"],
+  ];
+  const rw = 7.75, rh = 1.08, gap = 0.26, y0 = 1.55;
+  parts.forEach((p, i) => {
+    const y = y0 + i * (rh + gap);
+    card(s, M, y, rw, rh, CREAM);
+    circle(s, M + 0.25, y + (rh - 0.68) / 2, 0.68, DARK, "0" + (i + 1), GOLD, 18);
+    T(s, [
+      { text: p[0], options: { fontFace: HEAD, bold: true, fontSize: 20, breakLine: true } },
+      { text: p[1], options: { fontSize: 15, color: OLIVE } },
+    ], { x: M + 1.18, y: y + 0.08, w: 4.45, h: rh - 0.16, color: INK, valign: "middle", paraSpaceAfter: 2 });
+    s.addShape(pres.shapes.LINE, { x: M + 5.75, y: y + 0.22, w: 0, h: rh - 0.44, line: { color: OLIVE, width: 0.75, transparency: 50 } });
+    T(s, [
+      { text: p[2], options: { bold: true, breakLine: true } },
+      { text: p[3] },
+    ], { x: M + 5.95, y: y + 0.08, w: rw - 6.1, h: rh - 0.16, fontSize: 15, italic: true, color: INK, valign: "middle" });
+  });
+}
+footer(s, "Bekzodjon Kirgizbayev");
+
 // =====================================================================
-// 3 — The problem (Samira)
+// 4 — The problem (Samira)
 section("The problem — Samira");
 s = newSlide("Content");
 bg(s, "s03_problem.jpg", "Photo: open dump with plastic waste");
@@ -183,7 +212,7 @@ T(s, "Plastic waste doubled between 2000 and 2019 — and recycling is not the a
 }
 footer(s, "Samira Karimova");
 
-// 4 — Uzbekistan & SDG 12.5 (Samira)
+// 5 — Uzbekistan & SDG 12.5 (Samira)
 s = newSlide("Content");
 title(s, "Closer to Home: Uzbekistan & SDG 12.5", 34);
 ring(s, 11.7, -1.5, 2.6);
@@ -214,7 +243,7 @@ ring(s, 11.7, -1.5, 2.6);
 }
 footer(s, "Samira Karimova");
 
-// 5 — Why students? (Samira)
+// 6 — Why students? (Samira)
 s = newSlide("Content");
 s.addImage({ path: path.join(IMG, "s05_cup.jpg"), x: W - 5.2, y: 0, w: 5.2, h: H, altText: "Photo: coffee in a single-use paper cup" });
 title(s, "Why Students?");
@@ -234,7 +263,7 @@ T(s, "Students use single-use plastic almost every day.", { x: M, y: 1.45, w: 7.
 T(s, "Actually, “we” all do it.", { x: W - 5.0, y: 6.3, w: 4.4, h: 0.5, fontFace: HEAD, italic: true, fontSize: 20, color: GOLD, align: "right" });
 footer(s, "Samira Karimova");
 
-// 6 — Why awareness is not enough (Samira)
+// 7 — Why awareness is not enough (Samira)
 s = newSlide("Content");
 title(s, "Why Awareness Is Not Enough");
 ring(s, 11.7, -1.5, 2.6);
@@ -263,7 +292,7 @@ T(s, "Prompts, feedback and commitment work better than information campaigns.",
 footer(s, "Samira Karimova");
 
 // =====================================================================
-// 7 — The idea (Yasminabonu)
+// 8 — The idea (Yasminabonu)
 section("The challenge — Yasminabonu");
 s = newSlide("Content");
 title(s, "The Idea: One Item. One Tap. Every Evening.", 34);
@@ -304,7 +333,7 @@ ring(s, 11.7, -1.5, 2.6);
 }
 footer(s, "Yasminabonu Muxamedova");
 
-// 8 — Launch day (Yasminabonu)
+// 9 — Launch day (Yasminabonu)
 s = newSlide("Content");
 title(s, "Launch Day — 14 November 2026");
 ring(s, 11.7, -1.5, 2.6);
@@ -328,7 +357,7 @@ ring(s, 11.7, -1.5, 2.6);
 }
 footer(s, "Yasminabonu Muxamedova");
 
-// 9 — Running the challenge (Yasminabonu)
+// 10 — Running the challenge (Yasminabonu)
 s = newSlide("Content");
 title(s, "Running the Challenge");
 ring(s, 11.7, -1.5, 2.6);
@@ -358,7 +387,7 @@ ring(s, 11.7, -1.5, 2.6);
 }
 footer(s, "Yasminabonu Muxamedova");
 
-// 10 — Plan vs reality (Yasminabonu)
+// 11 — Plan vs reality (Yasminabonu)
 s = newSlide("Content");
 title(s, "Plan vs Reality");
 ring(s, 11.7, -1.5, 2.6);
@@ -381,7 +410,7 @@ ring(s, 11.7, -1.5, 2.6);
 footer(s, "Yasminabonu Muxamedova");
 
 // =====================================================================
-// 11 — Results (Diyora)
+// 12 — Results (Diyora)
 section("Results — Diyora");
 s = newSlide("Content");
 title(s, "Results: 14–20 November");
@@ -420,7 +449,7 @@ ring(s, 11.7, -1.5, 2.6);
 }
 footer(s, "Diyora Yunusova");
 
-// 12 — How much plastic (Diyora)
+// 13 — How much plastic (Diyora)
 s = newSlide("Content");
 title(s, "How Much Plastic Is That?");
 ring(s, 11.7, -1.5, 2.6);
@@ -449,7 +478,7 @@ ring(s, 11.7, -1.5, 2.6);
 }
 footer(s, "Diyora Yunusova");
 
-// 13 — A year at this pace (Diyora)
+// 14 — A year at this pace (Diyora)
 s = newSlide("Content");
 s.addImage({ path: path.join(IMG, "s13_bottles.jpg"), x: W - 5.6, y: 0, w: 5.6, h: H, altText: "Photo: plastic water bottles" });
 title(s, "A Year at This Pace");
@@ -470,7 +499,7 @@ T(s, "In absolute terms, 1.2\u00A0kg is small. But the group skipped about 15\u0
 }
 footer(s, "Diyora Yunusova");
 
-// 14 — Budget (Diyora)
+// 15 — Budget (Diyora)
 s = newSlide("Content");
 title(s, "Budget");
 ring(s, 11.7, -1.5, 2.6);
@@ -498,9 +527,7 @@ ring(s, 11.7, -1.5, 2.6);
 }
 footer(s, "Diyora Yunusova");
 
-// =====================================================================
-// 15 — Goals (Miraziz)
-section("Analysis — Miraziz");
+// 16 — Goals (Diyora)
 s = newSlide("Content");
 title(s, "Did We Reach Our Goals?");
 ring(s, 11.7, -1.5, 2.6);
@@ -524,9 +551,11 @@ ring(s, 11.7, -1.5, 2.6);
   });
   T(s, "The project achieved 1 of its 3 goals.", { x: M, y: 6.3, w: CW, h: 0.45, fontFace: HEAD, italic: true, fontSize: 20, color: GOLD });
 }
-footer(s, "Miraziz Mirzafarov");
+footer(s, "Diyora Yunusova");
 
-// 16 — Stakeholders (Miraziz)
+// =====================================================================
+// 17 — Stakeholders (Miraziz)
+section("Analysis & lessons — Miraziz");
 s = newSlide("Content");
 title(s, "Stakeholders");
 ring(s, 11.7, -1.5, 2.6);
@@ -562,7 +591,7 @@ ring(s, 11.7, -1.5, 2.6);
 }
 footer(s, "Miraziz Mirzafarov");
 
-// 17 — PF21 vs PFJ (Miraziz)
+// 18 — PF21 vs PFJ (Miraziz)
 s = newSlide("Content");
 title(s, "Plastic-Free 21 vs Plastic Free July");
 ring(s, 11.7, -1.5, 2.6);
@@ -588,7 +617,7 @@ ring(s, 11.7, -1.5, 2.6);
 }
 footer(s, "Miraziz Mirzafarov");
 
-// 18 — Strengths & weaknesses (Miraziz)
+// 19 — Strengths & weaknesses (Miraziz)
 s = newSlide("Content");
 title(s, "Strengths & Weaknesses");
 ring(s, 11.7, -1.5, 2.6);
@@ -625,9 +654,7 @@ ring(s, 11.7, -1.5, 2.6);
 }
 footer(s, "Miraziz Mirzafarov");
 
-// =====================================================================
-// 19 — Do differently (Bekzodjon)
-section("Wrap-up — Bekzodjon");
+// 20 — Do differently (Miraziz)
 s = newSlide("Content");
 s.addImage({ path: path.join(IMG, "s19_students.jpg"), x: W - 4.4, y: 0, w: 4.4, h: H, altText: "Photo: students working together around a table" });
 title(s, "What We Would Do Differently");
@@ -642,9 +669,9 @@ title(s, "What We Would Do Differently");
     T(s, t, { x: x + 1.05, y: y + 0.1, w: cw - 1.25, h: ch - 0.2, fontSize: 17, bold: true, color: INK, valign: "middle" });
   });
 }
-footer(s, "Bekzodjon Kirgizbayev");
+footer(s, "Miraziz Mirzafarov");
 
-// 20 — Conclusion (Bekzodjon)
+// 21 — Conclusion (Miraziz)
 s = newSlide("Content dark");
 s.addImage({ path: path.join(IMG, "s20_mug.jpg"), x: W - 7.2, y: 0, w: 7.2, h: H, altText: "Photo: tea in a reusable mug" });
 title(s, "Conclusion");
@@ -663,9 +690,9 @@ T(s, "A simple Telegram challenge can recruit students fast and collect daily be
 }
 T(s, "With promotion, better timing, fairer rewards and item-level data, the same format could support SDG 12.5 at our university.",
   { x: M, y: 5.45, w: 6.6, h: 1.0, fontSize: 17, color: OFF });
-footer(s, "Bekzodjon Kirgizbayev");
+footer(s, "Miraziz Mirzafarov");
 
-// 21 — Thank you (no footer)
+// 22 — Thank you (no footer)
 section("Closing");
 s = newSlide("Dark - no footer");
 bg(s, "s21_phone.jpg", "Photo: hand holding a smartphone");
@@ -678,7 +705,7 @@ T(s, ["Bekzodjon Kirgizbayev (Team Leader)", "Samira Karimova", "Yasminabonu Mux
   { x: M, y: 4.3, w: 6, h: 2.2, fontSize: 17, color: OFF, paraSpaceAfter: 6 });
 T(s, "Plastic-Free 21 | WUT  ·  SUST 1000 7T  ·  Webster University Tashkent", { x: M, y: 6.75, w: 8, h: 0.35, fontSize: 12, italic: true, color: MUTED });
 
-// 22 — References (no presenter footer)
+// 23 — References (no presenter footer)
 s = newSlide("References");
 title(s, "References");
 {
@@ -689,7 +716,7 @@ title(s, "References");
   T(s, mk(REFS.slice(7)), { x: M + colW + 0.4, y: 1.45, w: colW, h: 4.3, fontSize: 10.5, color: OFF, paraSpaceAfter: 7, objectName: "RefsRight" });
   T(s, [
     { text: "Photos: ", options: { bold: true, color: GOLD } },
-    { text: "Open Images Dataset (Flickr), CC BY 2.0 — Mario Bollini (title); HasGeek (team); Julien Belli (problem); Press Now (Bukhara); jwalsh (paper cup); Abdulla Al Muhairi (bottles); Cal America (students); Simon Cocks (mug); Valto Loikkanen (phone). Colour-graded and cropped. Figures 1–2: screenshots by the team." },
+    { text: "Open Images Dataset (Flickr), CC BY 2.0 — Mario Bollini (title); HasGeek (team); Ian Burt (contents); Julien Belli (problem); Press Now (Bukhara); jwalsh (paper cup); Abdulla Al Muhairi (bottles); Cal America (students); Simon Cocks (mug); Valto Loikkanen (phone). Colour-graded and cropped. Figures 1–2: screenshots by the team." },
   ], { x: M + colW + 0.4, y: 5.85, w: colW, h: 1.1, fontSize: 10, color: MUTED });
 }
 

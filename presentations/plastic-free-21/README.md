@@ -4,23 +4,22 @@ SUST 1000 7T: Introduction to Sustainability Studies · Webster University Tashk
 
 | File | What it is |
 |---|---|
-| `Plastic-Free-21.pptx` | The deck — 22 slides, 16:9, fully editable (native charts and tables, speaker notes on every slide) |
+| `Plastic-Free-21.pptx` | The deck — 23 slides, 16:9, fully editable (native charts and tables, speaker notes on every slide) |
 | `Plastic-Free-21.pdf` | PDF export for quick viewing / backup |
 | `Plastic-Free-21_Speaker-Script.docx` | Printable script, grouped by presenter |
 | `previews/` | One image per slide |
 
-## Running order (≈ 4 min per person, 1 slide ≈ 1 min)
+## Running order (each person speaks once, in order; max ≈ 4½ min, 1 slide ≈ 1 min)
 
-| Presenter | Slides |
-|---|---|
-| Bekzodjon Kirgizbayev | 1 Title · 2 Our Team |
-| Samira Karimova | 3 The Problem · 4 Uzbekistan & SDG 12.5 · 5 Why Students? · 6 Why Awareness Is Not Enough |
-| Yasminabonu Muxamedova | 7 The Idea · 8 Launch Day · 9 Running the Challenge · 10 Plan vs Reality |
-| Diyora Yunusova | 11 Results · 12 How Much Plastic Is That? · 13 A Year at This Pace · 14 Budget |
-| Miraziz Mirzafarov | 15 Goals · 16 Stakeholders · 17 PF21 vs Plastic Free July · 18 Strengths & Weaknesses |
-| Bekzodjon Kirgizbayev | 19 What We Would Do Differently · 20 Conclusion · 21 Thank you |
+| Presenter | Slides | Time |
+|---|---|---|
+| Bekzodjon Kirgizbayev | 1 Title · 2 Our Team · 3 What We Will Cover | ≈ 2 min |
+| Samira Karimova | 4 The Problem · 5 Uzbekistan & SDG 12.5 · 6 Why Students? · 7 Why Awareness Is Not Enough | ≈ 3¾ min |
+| Yasminabonu Muxamedova | 8 The Idea · 9 Launch Day · 10 Running the Challenge · 11 Plan vs Reality | ≈ 4 min |
+| Diyora Yunusova | 12 Results · 13 How Much Plastic Is That? · 14 A Year at This Pace · 15 Budget · 16 Did We Reach Our Goals? | ≈ 4½ min |
+| Miraziz Mirzafarov | 17 Stakeholders · 18 PF21 vs Plastic Free July · 19 Strengths & Weaknesses · 20 What We Would Do Differently · 21 Conclusion · 22 Thank you | ≈ 4⅓ min |
 
-Slide 22 (References) is not presented.
+Questions after slide 22 are answered by the whole team. Slide 23 (References) is not presented.
 
 ## Design
 
@@ -29,10 +28,11 @@ Dark moss green, gold headings and cream cards, matching the reference template.
 ## Photos
 
 Open Images Dataset (Flickr), CC BY 2.0, colour-graded and cropped (credited on the References slide):
-Mario Bollini (title) · HasGeek (team) · Julien Belli (problem) · Press Now (Bukhara) · jwalsh (paper cup) ·
+Mario Bollini (title) · HasGeek (team) · Ian Burt (contents) · Julien Belli (problem) · Press Now (Bukhara) · jwalsh (paper cup) ·
 Abdulla Al Muhairi (bottles) · Cal America (students) · Simon Cocks (mug) · Valto Loikkanen (phone).
 
 ## Rebuilding
 
 `source/build.js` (pptxgenjs) generates the deck from `notes.js`, `refs.js`, `img/` and `figures/`.
 `source/photos.py` documents the crop and colour grade of each photo.
+`source/script.py` (python-docx) builds the speaker script from the deck's speaker notes.

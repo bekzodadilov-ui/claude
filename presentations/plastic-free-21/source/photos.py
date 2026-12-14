@@ -65,4 +65,6 @@ a=grade(load('Stu23',4.4,7.5,fx=.6,fy=.5),bright=.82,contrast=1.05); a=fade(a,'l
 a=grade(load('Cup31',7.2,7.5,fx=.42,fy=.55),bright=.95); a=fade(a,'left',DARK,0.45,1.0,power=1.3); save(a,'s20_mug')
 # 21 thank you: full bleed
 a=grade(load('Sma2',13.333,7.5,fx=.72,fy=.5),bright=.85); a=fade(a,'left',DARK,0.27,0.6,power=1.2); a=overlay(a,DARK,.15); save(a,'s21_phone')
+# 3 contents: right panel, mountain of rubbish
+a=grade(load('Bag15',4.6,7.5,fx=.55,fy=.5),sat=.62,warm=.24,bright=.78,contrast=1.05); a=fade(a,'left',MOSS,0.55,1.0,power=1.4); a=fade(a,'bottom',MOSS,0.78,1.0,maxa=.85); save(a,'s03_contents')
 print('done')

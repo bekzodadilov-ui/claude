@@ -9,17 +9,17 @@ SUST 1000 7T: Introduction to Sustainability Studies · Webster University Tashk
 | `Plastic-Free-21_Speaker-Script.docx` | Printable script, grouped by presenter |
 | `previews/` | One image per slide |
 
-## Running order (each person speaks once, in order; max ≈ 4½ min, 1 slide ≈ 1 min)
+## Running order (whole talk ≈ 15 min; each person speaks once, in order)
 
 | Presenter | Slides | Time |
 |---|---|---|
-| Bekzodjon Kirgizbayev | 1 Title · 2 Our Team · 3 What We Will Cover | ≈ 2 min |
-| Samira Karimova | 4 The Problem · 5 Uzbekistan & SDG 12.5 · 6 Why Students? · 7 Why Awareness Is Not Enough | ≈ 3¾ min |
-| Yasminabonu Muxamedova | 8 The Idea · 9 Launch Day · 10 Running the Challenge · 11 Plan vs Reality | ≈ 4 min |
-| Diyora Yunusova | 12 Results · 13 How Much Plastic Is That? · 14 A Year at This Pace · 15 Budget · 16 Did We Reach Our Goals? | ≈ 4½ min |
-| Miraziz Mirzafarov | 17 Stakeholders · 18 PF21 vs Plastic Free July · 19 Strengths & Weaknesses · 20 What We Would Do Differently · 21 Conclusion · 22 Thank you | ≈ 4⅓ min |
+| Bekzodjon Kirgizbayev | 1 Title · 2 Our Team · 3 What We Will Cover | ≈ 1½ min |
+| Samira Karimova | 4 The Problem · 5 Uzbekistan & SDG 12.5 · 6 Why Students? · 7 Why Awareness Is Not Enough | ≈ 2¾ min |
+| Yasminabonu Muxamedova | 8 The Idea · 9 Launch Day · 10 Running the Challenge · 11 Plan vs Reality | ≈ 3⅓ min |
+| Diyora Yunusova | 12 Results · 13 How Much Plastic Is That? · 14 A Year at This Pace · 15 Budget · 16 Did We Reach Our Goals? | ≈ 3¼ min |
+| Miraziz Mirzafarov | 17 Stakeholders · 18 PF21 vs Plastic Free July · 19 Strengths & Weaknesses · 20 What We Would Do Differently · 21 Conclusion · 22 Thank you | ≈ 4 min |
 
-Questions after slide 22 are answered by the whole team. Slide 23 (References) is not presented.
+≈ 14 min 40 sec of speaking (≈ 1,800 words at ≈ 125 words per minute) plus slide changes. Questions after slide 22 are answered by the whole team. Slide 23 (References) is not presented.
 
 ## Design
 

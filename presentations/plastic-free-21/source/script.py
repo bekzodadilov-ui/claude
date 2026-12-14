@@ -31,9 +31,11 @@ def secs(tm):  # '≈1 min 15 sec' -> 75
     return (int(m.group(1)) * 60 if m else 0) + (int(sc.group(1)) if sc else 0)
 mins = {w: 0 for w in FULL}
 for i, t, who, tm, extra, body in slides: mins[who] += secs(tm)
+total = sum(mins.values())
 intro = doc.add_paragraph()
-intro.add_run(f'{len(p.slides)} slides · 5 presenters · each person speaks once, in order, without switching back and forth. '
-              'About 1 minute per slide, at most 4–5 minutes per person. The same text is in the PowerPoint speaker notes '
+intro.add_run(f'Whole talk ≈ 15 minutes: ≈{total // 60} min {total % 60:02d} sec of speaking plus slide changes and handovers '
+              f'(at a calm ≈125 words per minute). Questions come after that. {len(p.slides)} slides · 5 presenters · '
+              'each person speaks once, in order. The same text is in the PowerPoint speaker notes '
               '(View → Notes, or Presenter View).').italic = True
 for who, nums in order:
     doc.add_heading(f'{FULL[who]} — slides {nums[0]}–{nums[-1]}  (≈{mins[who] // 60} min {mins[who] % 60:02d} sec)', 1)

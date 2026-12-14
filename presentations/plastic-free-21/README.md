@@ -7,6 +7,7 @@ SUST 1000 7T: Introduction to Sustainability Studies · Webster University Tashk
 | `Plastic-Free-21.pptx` | The deck — 23 slides, 16:9, fully editable (native charts and tables, speaker notes on every slide) |
 | `Plastic-Free-21.pdf` | PDF export for quick viewing / backup |
 | `Plastic-Free-21_Speaker-Script.docx` | Printable script, grouped by presenter |
+| `Plastic-Free-21_QA-Prep.docx` | 79 likely questions with answers, one section per presenter (from the report) |
 | `previews/` | One image per slide |
 
 ## Running order (whole talk ≈ 15 min; each person speaks once, in order)
@@ -36,3 +37,4 @@ Abdulla Al Muhairi (bottles) · Cal America (students) · Simon Cocks (mug) · V
 `source/build.js` (pptxgenjs) generates the deck from `notes.js`, `refs.js`, `img/` and `figures/`.
 `source/photos.py` documents the crop and colour grade of each photo.
 `source/script.py` (python-docx) builds the speaker script from the deck's speaker notes.
+`source/qa.py` (python-docx) builds the Q&A preparation sheet.

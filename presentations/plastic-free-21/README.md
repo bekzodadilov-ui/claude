@@ -7,7 +7,7 @@ SUST 1000 7T: Introduction to Sustainability Studies · Webster University Tashk
 | `Plastic-Free-21.pptx` | The deck — 23 slides, 16:9, fully editable (native charts and tables, speaker notes on every slide), with cinematic transitions and animations |
 | `Plastic-Free-21.pdf` | PDF export for quick viewing / backup |
 | `Plastic-Free-21_Speaker-Script.docx` | Printable script, grouped by presenter |
-| `Plastic-Free-21_QA-Prep.docx` | 79 likely questions with answers, one section per presenter (from the report) |
+| `Plastic-Free-21_QA-Prep.docx` | 82 likely questions with answers, one section per presenter (from the report and the team's own Q&A notes) |
 | `previews/` | One image per slide |
 
 ## Running order (whole talk ≈ 15 min; each person speaks once, in order)

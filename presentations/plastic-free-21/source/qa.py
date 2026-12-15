@@ -21,7 +21,7 @@ POOL = [
  (False, "Why is it called “Plastic-Free 21”?", "Почему проект называется «Plastic-Free 21»?",
   "Because the challenge was planned for 21 days. “WUT” in the channel name “Plastic-Free 21 | WUT” stands for Webster University Tashkent.", None, False),
  (False, "Who did what in your team, and how did you divide the work?", "Кто что делал в команде и как вы распределили работу?",
-  "Bekzodjon was the team leader. Samira researched the problem and found the sources. Yasminabonu prepared and ran the challenge. Diyora kept the check-in records and calculated the results. Miraziz analysed the problems, compared our project with Plastic Free July and looked at the stakeholders. As team leader, I coordinated the work, and each of us presented our own part today.", "Это распределение прямо написано в репорте, в разделе Project Implementation.", False),
+  "Bekzodjon was the team leader. Samira researched the problem and found the sources. Yasminabonu prepared and ran the challenge. Diyora kept the check-in records and calculated the results. Miraziz analysed the problems, compared our project with Plastic Free July and looked at the stakeholders. As team leader, I coordinated the team, kept the deadlines and put the report and slides together. Each of us presented our own part today.", "Распределение ролей — из репорта (раздел Project Implementation); что делал руководитель — из вашего файла Plastic-Free_21_QA.", False),
  (False, "What was the timeline of the project?", "Как проект шёл по времени?",
   "We proposed the challenge in October 2026. We launched it on 14 November 2026, ran the daily polls from 14 to 20 November, and published the results on 21 November.", None, False),
 ]),
@@ -66,11 +66,11 @@ POOL = [
  (True, "Why did you add a cash prize? Doesn't money spoil real motivation?", "Зачем денежный приз? Деньги не портят настоящую мотивацию?",
   "We added it to encourage daily check-ins. It's a fair point — Plastic Free July has no prize and relies on personal and social motivation. In our case the prize helped people keep reporting, but the all-or-nothing rule was a weakness: after missing one day there was no reason to continue. Next time we would reward people by the number of days they checked in.", None, False),
  (True, "Why didn't you do the promotion week?", "Почему не было недели продвижения?",
-  "We planned one week of promotion in class group chats before the start, but it was not carried out — we only had the channel post and personal invitations on launch day. This is one of our weaknesses, and it may explain why only 21.4% of subscribers registered.",
-  "В репорте нет причины, ПОЧЕМУ продвижение не сделали. Если спросят «а почему?», договоритесь заранее и отвечайте честно.", True),
+  "We planned one week of promotion in class group chats before the start, but we ran out of time before finals, so we only had the channel post and personal invitations on launch day. This is one of our weaknesses, and it may explain why only 21.4% of subscribers registered.",
+  "Причина «не успели до сессии» — из вашего файла Plastic-Free_21_QA; в репорте её нет.", False),
  (True, "Why did you stop after 7 days instead of continuing after the exams?", "Почему остановились через 7 дней, а не продолжили после экзаменов?",
-  "It was the week before final exams, and the number of votes went down, so we ended the challenge after seven days instead of 21.",
-  "Почему не продолжили ПОСЛЕ экзаменов, в репорте не сказано. Договоритесь об ответе (например, сроки сдачи проекта), но говорите только то, что было на самом деле.", True),
+  "It was the week before final exams: the number of votes went down, and we were running out of time in the semester. So we stopped after seven days instead of 21 and reported what we had.",
+  "В репорте указана только первая причина (голоса упали); «не хватало времени» — из вашего файла Plastic-Free_21_QA. Называйте обе причины одинаково.", False),
  (False, "How were the winners rewarded?", "Как наградили победителей?",
   "On 21 November we published the results post, and each of the two participants who checked in on all seven days received 200,000 UZS — 400,000 UZS in total.", None, False),
  (False, "Why does your results post say “Nov 14 – Nov 21”?", "Почему в посте с результатами написано «Nov 14 – Nov 21»?",
@@ -118,8 +118,8 @@ POOL = [
   "[Agree on the answer with Diyora before the defence.]",
   "В репорте не сказано. Спросите у Диёры, входят ли голоса «Not today» в 59 отметок.", True),
  (False, "How did the number of votes change from day to day?", "Как менялось число голосов по дням?",
-  "The number of votes went down during the week, as participants started preparing for final exams.",
-  "Точных цифр по дням в репорте нет. Если у Диёры остались данные, подготовьте 1–2 цифры (например, первый и последний день).", True),
+  "We only kept the totals, not a daily breakdown. What we saw is that the number of votes went down during the week, as participants started preparing for final exams.",
+  "«Only totals» — из вашего файла Plastic-Free_21_QA. Не называйте цифр по дням.", False),
 ]),
 ("Miraziz Mirzafarov — analysis and lessons", [
  (True, "Who are your stakeholders, and why did you place them like that?", "Кто ваши стейкхолдеры и почему они так расположены?",
@@ -138,8 +138,8 @@ POOL = [
  (True, "What was your biggest weakness?", "Ваша главная слабая сторона?",
   "The short duration. We ran only 7 days, but Lally et al. (2010) found that forming a new habit took about 66 days, with a range of 18 to 254. The other weaknesses were only 2 finishers because of the all-or-nothing prize, no promotion week, self-reported data and no item-level data.", None, False),
  (False, "Lally found 66 days for a habit. Why did you plan only 21 days?", "Лалли говорит про 66 дней. Почему вы планировали только 21?",
-  "Even 21 days is at the short end — Lally et al. found 66 days on average, with a range of 18 to 254. A semester project has limited time, so 21 days was what we could fit. We see it as a first step; a longer challenge, like Plastic Free July's full month, would work better.",
-  "«Ограниченное время семестра» — логичное объяснение, но в репорте прямо не написано, почему выбрали 21 день.", False),
+  "Even 21 days is at the short end — Lally et al. found 66 days on average, with a range of 18 to 254. We chose 21 days as a realistic length for students within one semester. We see it as a first step; a longer challenge, like Plastic Free July's full month, would work better.",
+  "«Realistic length for students» — из вашего файла Plastic-Free_21_QA; в репорте причина выбора 21 дня не названа.", False),
  (True, "What would you do differently?", "Что бы вы сделали иначе?",
   "Start earlier in the semester, away from final exams. Promote the challenge one week before. Run the full 21 days. Give rewards based on the number of days checked in instead of all-or-nothing. Add the item type to the daily poll. And send reminders, share tips like Plastic Free July does, and run a survey before and after the challenge to see if habits changed.", None, False),
  (False, "How would tiered rewards work?", "Как работали бы награды по уровням?",
@@ -150,7 +150,7 @@ POOL = [
  (False, "Could this work for the whole university?", "Сработает ли это для всего университета?",
   "We think so, with changes: a week of promotion, better timing, a fairer reward system and item-level data. With these, the same format could support SDG target 12.5 on a larger scale at our university.", None, False),
  (False, "What did you learn from this project?", "Чему вы научились в этом проекте?",
-  "That a simple format can get people involved quickly and collect daily data almost for free — but timing and reward design matter a lot. Exam week cut our challenge short, and the all-or-nothing prize stopped people after one missed day. We also learned that measurement must be planned in advance — we should have asked for the item type in the poll.",
+  "Timing and promotion matter more than the idea. A simple format can get people involved quickly and collect daily data almost for free — but timing and reward design matter a lot. Exam week cut our challenge short, and the all-or-nothing prize stopped people after one missed day. We also learned that measurement must be planned in advance — we should have asked for the item type in the poll.",
   "Это вопрос о вашем опыте — можно дополнить своими словами.", False),
 ]),
 ("Whole team — critical and methodological questions", [
@@ -171,9 +171,15 @@ POOL = [
  (False, "How did you choose the prize amount of 400,000 UZS?", "Как выбрали сумму приза 400 000 сумов?",
   "[Agree on the real answer before the defence.]",
   "В репорте не объяснено. Можно добавить, что это была единственная статья расходов и её оплатила команда.", True),
- (False, "Why was the Telegram channel deleted?", "Почему канал удалили?",
-  "[Agree on the real answer before the defence.]",
-  "В репорте сказано только, что канал удалили после окончания челленджа, но не почему.", True),
+ (False, "Can you show us the channel or the polls?", "Можете показать канал или опросы?",
+  "Unfortunately not — the channel was deleted after the challenge ended. The screenshots in Figures 1 and 2 were taken during the project.",
+  "Если спросят, ПОЧЕМУ удалили, причины нет ни в репорте, ни в вашем файле — договоритесь об ответе.", True),
+ (False, "Why did you add people to the channel yourselves?", "Зачем вы сами добавляли людей в канал?",
+  "It was the fastest way without a promotion week. But joining the challenge was voluntary: only people who replied “Yes, I'm in” were counted as participants.",
+  "Из вашего файла Plastic-Free_21_QA; совпадает с репортом.", False),
+ (True, "How was the prize paid?", "Как выплатили приз?",
+  "In cash: 200,000 UZS to each of the two finishers. We met them on campus on [date]. We have no photos, but we have the messages arranging it, and they can confirm.",
+  "Из вашего файла Plastic-Free_21_QA. Обязательно замените [date] реальной датой.", True),
 ]),
 ("About the presentation", [
  (True, "Are these photos from your campus or your project?", "Эти фото с вашего кампуса или из проекта?",
@@ -188,6 +194,9 @@ POOL = [
 
 
 NEW = [
+ (True, "What was the main lesson of the project?", "Какой главный урок проекта?",
+  "Timing and promotion matter more than the idea. We launched right before final exams and skipped the promotion week, which probably cost us sign-ups and cut the challenge to seven days.",
+  "Главная мысль — из вашего файла Plastic-Free_21_QA.", False),
  (False, "Why did you choose a challenge and not an awareness campaign?", "Почему челлендж, а не информационная кампания?",
   "Because awareness alone doesn't change behaviour — people use plastic out of habit and convenience (Heidbreder et al., 2019). A challenge adds what works better: a specific commitment and a daily prompt. That's why each participant chose one item and answered a poll every evening.", None, False),
  (False, "What was the hardest part of the project?", "Что было самым сложным в проекте?",
@@ -222,7 +231,7 @@ ROLES = [
  ("Bekzodjon Kirgizbayev — team leader (slides 1–3)",
   "Роль: руководитель команды. Спросят про проект в целом, итоги, сроки, команду и саму презентацию.",
   pick("Can you summarise", "Was your project successful", "Your introduction says", "Why is it called", "Who did what",
-       "What was the timeline", "Why did you choose a challenge", "What was the hardest", "Did you, the team",
+       "What was the timeline", "What was the main lesson", "Why did you choose a challenge", "What was the hardest", "Did you, the team",
        "Are these photos")),
  ("Samira Karimova — problem research and sources (slides 4–7)",
   "Роль: исследование проблемы и источники. Спросят про статистику, Узбекистан, SDG 12.5, исследования и источники.",
@@ -233,7 +242,8 @@ ROLES = [
   "Роль: подготовка и проведение челленджа. Спросят, как всё было устроено, про регистрацию, опросы, приз, изменения плана и приватность.",
   pick("How exactly did", "Why only one item", "How did people register", "How did you get 56", "Why did you post the poll",
        "What changed compared", "Why did you drop", "Why did you add a cash", "How did you choose the prize", "Why didn't you do the promotion",
-       "Why did you stop after", "How were the winners", "Why does your results post", "How did you protect", "Why was the Telegram channel",
+       "Why did you add people", "Why did you stop after", "How were the winners", "How was the prize paid", "Why does your results post",
+       "How did you protect", "Can you show us",
        "Were your participants students")),
  ("Diyora Yunusova — check-in records and results (slides 12–16)",
   "Роль: учёт отметок и расчёт результатов. Спросят про цифры, проценты, расчёт килограммов, бюджет и цели.",
@@ -251,6 +261,13 @@ ROLES = [
 assert not ALL, list(ALL)
 SECTIONS = [(h, qs) for h, _, qs in ROLES]
 ROLE_RU = {h: r for h, r, _ in ROLES}
+SELF = {  # "what exactly did you do?" — wording from the team's own Q&A file
+ 'Bekzodjon': "I was the team leader. I coordinated the team, kept deadlines and put the report and slides together.",
+ 'Samira': "I researched the problem and found our sources: global and Uzbek plastic data and the research on behaviour change.",
+ 'Yasminabonu': "I prepared and ran the challenge: the channel, the launch post, the invitations, the daily polls and the results post.",
+ 'Diyora': "I kept the check-in records and calculated the results, the plastic weight and the budget.",
+ 'Miraziz': "I did the analysis: stakeholders, the Plastic Free July comparison, strengths, weaknesses and what we would change.",
+}
 
 doc = Document()
 st = doc.styles['Normal']; st.font.name = 'Arial'; st.font.size = Pt(11)
@@ -268,8 +285,8 @@ def para(text, size=11, color=None, bold=False, italic=False, after=2, before=0,
     return p
 
 total = sum(len(q) for _, q in SECTIONS)
-para(f'{total} вопросов, которые могут задать по репорту и презентации. Все ответы — по тексту репорта GROUPPROJECTSUST.docx, '
-     'на простом английском, их можно говорить как есть. Вопросы разделены по ролям: у каждого из пятерых свой блок — '
+para(f'{total} вопросов, которые могут задать по репорту и презентации. Ответы — по тексту репорта GROUPPROJECTSUST.docx и вашему файлу Plastic-Free_21_QA '
+     '(такие места отмечены в примечаниях), на простом английском, их можно говорить как есть. Вопросы разделены по ролям: у каждого из пятерых свой блок — '
      'вопросы, которые скорее всего зададут именно ему, по его части репорта и слайдам.', after=6)
 para('★ — самые вероятные вопросы, их стоит выучить в первую очередь.', after=1)
 para('⚠ — в репорте нет ответа. Договоритесь в команде заранее и отвечайте одинаково. Не придумывайте фактов.', after=8)
@@ -293,7 +310,10 @@ n = 0
 for head, qs in SECTIONS:
     doc.add_page_break()  # each presenter starts on a new page, so it can be printed separately
     h = doc.add_heading(head, 1)
-    para(ROLE_RU[head], size=10, color=OLIVE, italic=True, after=4)
+    para(ROLE_RU[head], size=10, color=OLIVE, italic=True, after=3)
+    sp = doc.add_paragraph(); sp.paragraph_format.space_after = Pt(4)
+    r = sp.add_run('Если спросят, что именно вы делали: '); r.bold = True; r.font.size = Pt(10.5); r.font.color.rgb = DARK
+    r = sp.add_run('“' + SELF[head.split()[0]] + '”'); r.italic = True; r.font.size = Pt(10.5)
     for likely, q, ru, a, note, team in qs:
         n += 1
         p = doc.add_paragraph(); p.paragraph_format.space_before = Pt(9); p.paragraph_format.space_after = Pt(1)
@@ -302,6 +322,8 @@ for head, qs in SECTIONS:
         r.bold = True; r.font.size = Pt(12); r.font.color.rgb = DARK
         rp = para(ru, size=10, color=GREY, italic=True, after=2); rp.paragraph_format.keep_with_next = True
         ap = doc.add_paragraph(); ap.paragraph_format.space_after = Pt(2)
+        ap.paragraph_format.keep_together = True
+        if note: ap.paragraph_format.keep_with_next = True  # don't strand the note on the next page
         lab = ap.add_run('Answer: '); lab.bold = True; lab.font.color.rgb = OLIVE
         ap.add_run(a)
         if note:
